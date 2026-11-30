@@ -1,6 +1,6 @@
 ---
 layout: project
-title: The Boeing 737 MAX Crashes: Constraints, Failures, and Prevention
+title: "The Boeing 737 MAX Crashes: Constraints, Failures, and Prevention"
 description: Ethical Analysis Essay for Engineers and Society Class
 image: /assets/images/picformae4300.png
 ---
@@ -12,6 +12,6 @@ pressure, poor communication, weak regulatory oversight, and fear of speaking up
 Through this assignment, I learned to look past the technical cause of a failure to the organizational and ethical decisions behind it. 
 I also came away with a clearer sense of an engineer's responsibility to the public when it conflicts with schedules or company pressure.
 
-My full essay is in the PDF below
+My full essay is in the PDF below:
 
 <iframe src="{{ 'assets/images/MAE 4300 Essay.pdf' | relative_url }}" width="100%" height="800px"></iframe>
