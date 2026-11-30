@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "The Boeing 737 MAX Crashes: Constraints, Failures, and Prevention"
+title: "Boeing 737 MAX Ethical Analysis"
 description: Ethical Analysis Essay for Engineers and Society Class
 image: /assets/images/picformae4300.png
 ---
